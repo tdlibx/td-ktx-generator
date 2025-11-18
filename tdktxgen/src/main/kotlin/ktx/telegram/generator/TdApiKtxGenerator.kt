@@ -19,7 +19,6 @@ import org.jetbrains.kotlin.com.intellij.psi.PsiClass
 import org.jetbrains.kotlin.com.intellij.psi.PsiJavaFile
 import org.jetbrains.kotlin.com.intellij.psi.PsiType
 import org.jetbrains.kotlin.com.intellij.psi.impl.source.PsiClassReferenceType
-import org.jetbrains.kotlin.com.intellij.psi.javadoc.PsiDocTag
 import java.io.File
 import java.nio.file.Paths
 
@@ -32,7 +31,7 @@ const val API_FIELD_NAME = "api"
 const val API_NAME = "TelegramFlow"
 
 val currentPath: String = System.getProperty("user.dir")
-val apiPath = "$currentPath/../td/libtd/src/main/java/org/drinkless/td/libcore/telegram/TdApi.java"
+val apiPath = "$currentPath/../td/libtd/src/main/java/org/drinkless/tdlib/TdApi.java"
 val outputPath = "$currentPath/../td-flow/libtd-ktx/src/main/java"
 
 var objects: List<PsiClass> = emptyList()

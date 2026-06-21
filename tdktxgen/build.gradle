@@ -19,6 +19,7 @@ compileTestKotlin {
 }
 
 jar {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     manifest {
         attributes(
                 'Main-Class': 'ktx.telegram.generator.TdApiKtxGeneratorKt'
